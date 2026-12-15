@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 520">
+  <defs>
+    <linearGradient id="bark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#75401e"/><stop offset=".42" stop-color="#a9652e"/><stop offset=".72" stop-color="#985222"/><stop offset="1" stop-color="#6e391d"/></linearGradient>
+  </defs>
+  <!-- Narrow, tapered trunk. The top meets the central branches and the roots meet the ground line. -->
+  <g transform="translate(155 225) scale(.5 .57)">
+    <path d="M277 490C284 425 289 370 293 314c2-34 3-65 5-95 2-23 4-42 6-56 4 29 7 58 8 88 2 46 4 87 8 129 4 45 9 82 18 110Z" fill="url(#bark)"/>
+    <path d="M288 478c5-56 8-117 12-174 2-47 4-83 7-115" fill="none" stroke="#c17b3b" stroke-width="5" opacity=".34" stroke-linecap="round"/>
+    <path d="M277 490c-14 4-24 7-34 13 22-1 41-3 60-7 14 5 30 8 47 8-13-7-23-11-34-14Z" fill="#81431f" opacity=".75"/>
+  </g>
+</svg>

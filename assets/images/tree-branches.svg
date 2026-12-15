@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 520">
+  <g fill="none" stroke="#92501f" stroke-linecap="round" stroke-linejoin="round">
+    <path class="branch-draw" d="M302 317C291 280 273 252 244 225c-16-15-31-27-47-39" stroke-width="5.6"/>
+    <path class="branch-draw" d="M294 280C270 260 254 242 245 218c-6-17-8-34-9-53" stroke-width="4.4"/>
+    <path class="branch-draw" d="M307 300C325 272 345 249 374 225c20-16 39-30 57-44" stroke-width="5.6"/>
+    <path class="branch-draw" d="M311 260C334 241 348 218 356 193c5-17 8-32 10-50" stroke-width="4.4"/>
+    <path class="branch-draw" d="M299 235C283 215 275 194 275 169c0-17 2-34 5-51" stroke-width="4.4"/>
+    <path class="branch-draw" d="M238 218c-13-15-24-31-33-49" stroke-width="3.1"/>
+    <path class="branch-draw" d="M356 195c13-14 24-30 33-46" stroke-width="3.1"/>
+  </g>
+</svg>

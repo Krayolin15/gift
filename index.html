@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f4">
+  <meta name="description" content="A little romantic digital gift, made with love.">
+  <title>Gift For Her</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/heart.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <main class="scene" id="scene" aria-label="A romantic gift experience">
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <div class="scene-controls" aria-label="Experience controls">
+      <button class="round-control sound-control" id="soundControl" type="button" aria-label="Sound settings" aria-pressed="false" title="Sound settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l4 3V7l-4 3H4Z"/><path d="M15 9.5a4 4 0 0 1 0 5M17.5 7a7.5 7.5 0 0 1 0 10"/></svg>
+      </button>
+      <button class="round-control pause-control" id="pauseControl" type="button" aria-label="Pause animations" aria-pressed="false" title="Pause animations">
+        <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/></svg>
+        <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6V6Z"/></svg>
+      </button>
+    </div>
+
+    <section class="intro-stage" id="introStage" aria-label="Begin the experience">
+      <button class="intro-heart-button" id="startButton" type="button" aria-label="Click me, love, to grow the heart tree">
+        <img src="assets/images/heart.svg" alt="" class="intro-heart-art">
+        <span class="intro-prompt">Click me, love</span>
+      </button>
+    </section>
+
+    <p class="love-heading" id="loveHeading" aria-live="polite">I love you</p>
+
+    <div class="ground-line" id="groundLine" aria-hidden="true"></div>
+
+    <div class="tree-wrap" id="treeWrap" aria-label="A tree with a heart-shaped canopy">
+      <img class="tree-layer trunk-layer" src="assets/images/tree-trunk.svg" alt="" draggable="false">
+      <img class="tree-layer branch-layer" src="assets/images/tree-branches.svg" alt="" draggable="false">
+      <svg class="canopy-layer" id="canopy" viewBox="0 0 620 520" role="img" aria-label="Hundreds of colourful heart-shaped leaves">
+        <title>A heart-shaped canopy made of colourful little hearts</title>
+      </svg>
+    </div>
+
+    <section class="love-panel" id="lovePanel" aria-label="Our time together">
+      <button class="letter-trigger" id="letterTrigger" type="button" aria-label="Open your letter" disabled>
+        <img src="assets/images/heart.svg" alt="" class="letter-heart-art">
+        <span>Letter</span>
+      </button>
+      <div class="counter-block">
+        <p class="counter-label">Our time together...</p>
+        <div class="counter" id="relationshipCounter" aria-live="off">
+          <span class="time-unit"><strong data-time="months">0</strong><small data-unit="months">months</small></span>
+          <span class="time-unit"><strong data-time="days">0</strong><small data-unit="days">days</small></span>
+          <span class="time-unit"><strong data-time="hours">00</strong><small>hrs</small></span>
+          <span class="time-unit"><strong data-time="minutes">00</strong><small>min</small></span>
+          <span class="time-unit"><strong data-time="seconds">00</strong><small>sec</small></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="floating-particles" id="floatingParticles" aria-hidden="true"></div>
+
+    <footer class="site-credit">designed by Krayolin Kisten</footer>
+
+    <div class="letter-overlay" id="letterOverlay" aria-hidden="true">
+      <section class="letter-panel" id="letterPanel" role="dialog" aria-modal="true" aria-labelledby="letterTitle" tabindex="-1">
+        <button class="close-letter" id="closeLetter" type="button" aria-label="Close letter">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg>
+        </button>
+        <div class="letter-copy-wrap">
+          <h1 class="visually-hidden" id="letterTitle">A letter for you</h1>
+          <div class="letter-copy" id="letterCopy">
+            <span class="letter-typed" id="letterTyped"></span><span class="typing-cursor" id="typingCursor" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="character-showcase" aria-label="A carousel of cute illustrated characters">
+          <div class="character-stage" id="characterStage">
+            <article class="character-card" data-slot="-1.5" style="--slot:-1.5;--scale:.88;--depth:0px;--tilt:-8deg">
+              <img src="assets/images/bear-hug.png" alt="A round white bear and a warm brown bear hugging">
+            </article>
+            <article class="character-card" data-slot="-.5" style="--slot:-.5;--scale:1;--depth:20px;--tilt:-3deg">
+              <img src="assets/images/bear-kiss.png" alt="A white teddy bear kissing the cheek of a brown teddy bear">
+            </article>
+            <article class="character-card" data-slot=".5" style="--slot:.5;--scale:1;--depth:20px;--tilt:3deg">
+              <img src="assets/images/bear-heart.png" alt="A white and brown teddy bear holding a pink heart together">
+            </article>
+            <article class="character-card" data-slot="1.5" style="--slot:1.5;--scale:.88;--depth:0px;--tilt:8deg">
+              <img src="assets/images/bear-cuddle.png" alt="A white and brown teddy bear cuddling under a pink blanket">
+            </article>
+          </div>
+          <div class="carousel-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="announcement" id="announcement" role="status" aria-live="polite"></div>
+  </main>
+</body>
+</html>
